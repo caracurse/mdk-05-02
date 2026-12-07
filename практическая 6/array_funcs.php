@@ -12,15 +12,15 @@
         <h1>Функции для массивов</h1>
         <h2>Задание 1</h2>
         <?php
-        $array = [5, 4, 3, 2, 1, 0, -1, -2, -3, -4, -5];
+        $array = [5, -4, 3, 2, 1, 0, -1, -2, 3, -4, -5];
         echo 'Начальный массив: ';
         print_r($array);
         echo "<br><br>";
-        function PosNum($val)
+        function posNum($val)
         {
             return $val > -1;
         }
-        $numbers = array_filter($array, "PosNum");
+        $numbers = array_filter($array, "posNum");
         echo 'Результат: ';
         echo htmlspecialchars(implode(', ', $numbers));
         ?>
@@ -134,7 +134,7 @@
 
         print_r($res);
         ?>
-        
+
         <hr>
 
         <h2>Задание 8</h2>
